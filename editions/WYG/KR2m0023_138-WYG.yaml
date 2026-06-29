@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0023/WYG/v1/juan/138
+seq: 138
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0023_WYG_138-1a, image: WYG0647/WYG0647-0640c.png}
+body:
+  text: 政和五禮新儀卷一百三十二吉禮闕政和五禮新儀卷一百三十二
+  hash: sha256:375651964551c6f2bd8690befd0214302a9f909321deebe3e78c3cc48e880bd6
+metadata:
+  title: 政和五禮新儀
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:23.126389'
+  juan_title: 卷一百三十二
+  source:
+    repository: kanripo
+    path: KR2m0023/KR2m0023_138.txt
+hash: sha256:cc48ebf40515f6e16dce1247459c21af231ffb2d7807cf9a3cb1334474727caa

@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0023/WYG/v1/juan/116
+seq: 116
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0023_WYG_116-1a, image: WYG0647/WYG0647-0590a.png}
+body:
+  text: 政和五禮新儀卷一百十吉禮朔祭别廟儀闕齋戒闕陳設闕省饌闕行事闕政和五禮新儀巻一百十
+  hash: sha256:e5ef7bbef7120654d4f019a4d52ad52f68ac602a078c10f9b8a096931cf7e740
+metadata:
+  title: 政和五禮新儀
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:23.126389'
+  juan_title: 卷一百十
+  source:
+    repository: kanripo
+    path: KR2m0023/KR2m0023_116.txt
+hash: sha256:951ebfdac55d93ec5c3aef27ce10ba83a10cbf05abcd7e306bbe1f5584fdbc14

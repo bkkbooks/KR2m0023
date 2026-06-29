@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0023/WYG/v1/juan/114
+seq: 114
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0023_WYG_114-1a, image: WYG0647/WYG0647-0589a.png}
+body:
+  text: 政和五禮新儀卷一百八吉禮皇帝親祠前期朝享太廟儀下闕政和五禮新儀巻一百八
+  hash: sha256:291238c05dac30a49691b01b9c4e441ef38122fa3a5b18ffd778d357e1690636
+metadata:
+  title: 政和五禮新儀
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:23.126389'
+  juan_title: 卷一百八
+  source:
+    repository: kanripo
+    path: KR2m0023/KR2m0023_114.txt
+hash: sha256:f2e331f1fbfd41e6491aecebcb9c9c7cd78b7a248a480cb24dcc4951b331ca81

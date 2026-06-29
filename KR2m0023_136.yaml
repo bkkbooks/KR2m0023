@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0023/krp/v1/juan/136
+seq: 136
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0023_WYG_136-1a, image: WYG0647/WYG0647-0639c.png}
+body:
+  text: 政和五禮新儀卷一百三十吉禮闕政和五禮新儀卷一百三十
+  hash: sha256:c837c76e78dcb59d01ef7600e047474f6453ea4ae809a14ffadfdda4cb7c30a1
+metadata:
+  title: 政和五禮新儀
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:51:23.126389'
+  juan_title: 卷一百三十
+  source:
+    repository: kanripo
+    path: KR2m0023/KR2m0023_136.txt
+hash: sha256:777b1cba79cf7027dc934742468d5bed8f8eb0c97e53e126bba9eab3a31aa423

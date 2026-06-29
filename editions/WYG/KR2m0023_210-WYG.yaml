@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0023/WYG/v1/juan/210
+seq: 210
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0023_WYG_210-1a, image: WYG0647/WYG0647-0858c.png}
+body:
+  text: 政和五禮新儀卷二百四嘉禮節日賜飲食儀前期執事者設中使次於大門外道西南向望闕設受賜褥位於庭又設香案於位前其日中使至親王大門外掌次者延入次親王常服出詣庭中望闕褥位立定直省官引中使入中門執事者二人對捧賜從入中使立於親王之右宣曰有勑親王再拜訖躬身中使又宣曰某節賜卿某物若干親王搢笏跪執事者捧賜物少前親王受訖執事者以賜物過親王執笏俛伏興又再拜親王搢笏以謝表授中使中使搢笏受表各執笏親王與中使相見如常儀中使退持表以聞政和五禮新儀卷二百四
+  hash: sha256:da32dc1f768d00d0b2541a0542f27d9cf3b0df386bf1edde54383f02e5b72b7e
+metadata:
+  title: 政和五禮新儀
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:51:23.126389'
+  juan_title: 卷二百四
+  source:
+    repository: kanripo
+    path: KR2m0023/KR2m0023_210.txt
+hash: sha256:4f0b87bbb07523b6ef2be8dbe93b15690816356f858a92b6bd336632cea7545a

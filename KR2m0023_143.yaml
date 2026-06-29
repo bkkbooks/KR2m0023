@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0023/krp/v1/juan/143
+seq: 143
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0023_WYG_143-1a, image: WYG0647/WYG0647-0644a.png}
+body:
+  text: 政和五禮新儀卷一百三十七賔禮大慶殿元正冬至大朝會儀中闕政和五禮新儀卷一百三十七
+  hash: sha256:a26dc3279e9208eb7dc18a222a56e11538eba1ff5031481954658eed856f3a19
+metadata:
+  title: 政和五禮新儀
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:51:23.126389'
+  juan_title: 卷一百三十七
+  source:
+    repository: kanripo
+    path: KR2m0023/KR2m0023_143.txt
+hash: sha256:15dadc2df5466cae5f1d5688d18d5adaa92b12da413ce73349180d4fc9d82a91
