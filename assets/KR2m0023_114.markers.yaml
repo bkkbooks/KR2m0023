@@ -89,8 +89,9 @@ markers:
       ', id: KR2m0023_krp_114-bkkkrnewl16}
   - {type: line-break, offset: 25, content: '', id: KR2m0023_WYG_114-1b08}
   - {type: indent, offset: 25, content: 　, id: KR2m0023_krp_114-bkkind15}
+  - {type: substitution, offset: 31, original: 巻, replacement: 卷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20024}}
   - {type: 'kr:newline', offset: 35, content: '
 
       ', id: KR2m0023_krp_114-bkkkrnewl17}
   back: []
-hash: sha256:e687f7c99b026ab89d52718176b8582d9a9c9878000378e22772f6db8bf96d7c
+hash: sha256:ba1fe085eba0e9f1a97448cceb5c99aa527ab1edc1b3ada17d2b578994f79b54
