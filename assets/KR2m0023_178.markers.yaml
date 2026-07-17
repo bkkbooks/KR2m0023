@@ -36,6 +36,7 @@ markers:
       ', id: KR2m0023_krp_178-bkkkrnewl6}
   - {type: line-break, offset: 43, content: '', id: KR2m0023_WYG_178-1a07}
   - {type: punctuation, offset: 58, content: (, id: KR2m0023_krp_178-bkkpn1}
+  - {type: voice, offset: 58, length: 9, name: note, id: n1}
   - {type: punctuation, offset: 63, content: /, id: KR2m0023_krp_178-bkkpn2}
   - {type: punctuation, offset: 67, content: ), id: KR2m0023_krp_178-bkkpn3}
   - {type: 'kr:newline', offset: 68, content: '
@@ -43,6 +44,7 @@ markers:
       ', id: KR2m0023_krp_178-bkkkrnewl7}
   - {type: line-break, offset: 68, content: '', id: KR2m0023_WYG_178-1a08}
   - {type: punctuation, offset: 72, content: (, id: KR2m0023_krp_178-bkkpn4}
+  - {type: voice, offset: 72, length: 11, name: note, id: n2}
   - {type: substitution, offset: 76, original: 㕔, replacement: 廳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-1659}}
   - {type: punctuation, offset: 78, content: /, id: KR2m0023_krp_178-bkkpn5}
   - {type: punctuation, offset: 83, content: ), id: KR2m0023_krp_178-bkkpn6}
@@ -313,6 +315,7 @@ markers:
       ', id: KR2m0023_krp_178-bkkkrnewl68}
   - {type: line-break, offset: 1117, content: '', id: KR2m0023_WYG_178-4b06}
   - {type: punctuation, offset: 1125, content: (, id: KR2m0023_krp_178-bkkpn7}
+  - {type: voice, offset: 1125, length: 16, name: note, id: n3}
   - {type: punctuation, offset: 1133, content: /, id: KR2m0023_krp_178-bkkpn8}
   - {type: punctuation, offset: 1141, content: ), id: KR2m0023_krp_178-bkkpn9}
   - {type: substitution, offset: 1143, original: 珪, replacement: 圭, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20001}}
@@ -683,4 +686,4 @@ markers:
 
       ', id: KR2m0023_krp_178-bkkkrnewl143}
   back: []
-hash: sha256:02c8cf0530942d5c35877ff40ae0197b433d3395df05306bd4fea18b22c783f5
+hash: sha256:50a8bf9cbbdc9a6a9d16633689f29b88e327e186fe44029d4f202b3e6f3e2805

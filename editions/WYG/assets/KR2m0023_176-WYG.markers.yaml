@@ -32,6 +32,7 @@ markers:
       ', id: KR2m0023_WYG_176-bkkkrnewl5}
   - {type: line-break, offset: 25, content: '', id: KR2m0023_WYG_176-1a06}
   - {type: punctuation, offset: 42, content: (, id: KR2m0023_WYG_176-bkkpn1}
+  - {type: voice, offset: 42, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 46, content: /, id: KR2m0023_WYG_176-bkkpn2}
   - {type: punctuation, offset: 49, content: ), id: KR2m0023_WYG_176-bkkpn3}
   - {type: 'kr:newline', offset: 49, content: '
@@ -99,6 +100,7 @@ markers:
       ', id: KR2m0023_WYG_176-bkkkrnewl21}
   - {type: line-break, offset: 322, content: '', id: KR2m0023_WYG_176-2a04}
   - {type: punctuation, offset: 332, content: (, id: KR2m0023_WYG_176-bkkpn4}
+  - {type: voice, offset: 332, length: 21, name: note, id: n2}
   - {type: punctuation, offset: 343, content: /, id: KR2m0023_WYG_176-bkkpn5}
   - {type: punctuation, offset: 353, content: ), id: KR2m0023_WYG_176-bkkpn6}
   - {type: 'kr:newline', offset: 353, content: '
@@ -110,6 +112,7 @@ markers:
       ', id: KR2m0023_WYG_176-bkkkrnewl23}
   - {type: line-break, offset: 374, content: '', id: KR2m0023_WYG_176-2a06}
   - {type: punctuation, offset: 387, content: (, id: KR2m0023_WYG_176-bkkpn7}
+  - {type: voice, offset: 387, length: 9, name: note, id: n3}
   - {type: punctuation, offset: 392, content: /, id: KR2m0023_WYG_176-bkkpn8}
   - {type: punctuation, offset: 396, content: ), id: KR2m0023_WYG_176-bkkpn9}
   - {type: 'kr:newline', offset: 399, content: '
@@ -129,6 +132,7 @@ markers:
       ', id: KR2m0023_WYG_176-bkkkrnewl27}
   - {type: line-break, offset: 441, content: '', id: KR2m0023_WYG_176-2b01}
   - {type: punctuation, offset: 460, content: (, id: KR2m0023_WYG_176-bkkpn10}
+  - {type: voice, offset: 460, length: 7, name: note, id: n4}
   - {type: punctuation, offset: 462, content: /, id: KR2m0023_WYG_176-bkkpn11}
   - {type: punctuation, offset: 464, content: ), id: KR2m0023_WYG_176-bkkpn12}
   - {type: 'kr:newline', offset: 464, content: '
@@ -325,4 +329,4 @@ markers:
 
       ', id: KR2m0023_WYG_176-bkkkrnewl71}
   back: []
-hash: sha256:89cb97c1f43ec0861cea04d82f1642c0eee976205f32b838fc04c0493eb5f159
+hash: sha256:66dc3ddb042f4c50239ffd1d351b4182adca1b4f366bb044e712b45b70dd2c37

@@ -90,6 +90,7 @@ markers:
       ', id: KR2m0023_krp_162-bkkkrnewl18}
   - {type: line-break, offset: 256, content: '', id: KR2m0023_WYG_162-2a01}
   - {type: punctuation, offset: 272, content: (, id: KR2m0023_krp_162-bkkpn1}
+  - {type: voice, offset: 272, length: 10, name: note, id: n1}
   - {type: punctuation, offset: 277, content: /, id: KR2m0023_krp_162-bkkpn2}
   - {type: punctuation, offset: 282, content: ), id: KR2m0023_krp_162-bkkpn3}
   - {type: 'kr:newline', offset: 282, content: '
@@ -152,6 +153,7 @@ markers:
       ', id: KR2m0023_krp_162-bkkkrnewl31}
   - {type: line-break, offset: 488, content: '', id: KR2m0023_WYG_162-2b05}
   - {type: punctuation, offset: 507, content: (, id: KR2m0023_krp_162-bkkpn4}
+  - {type: voice, offset: 507, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 509, content: /, id: KR2m0023_krp_162-bkkpn5}
   - {type: punctuation, offset: 511, content: ), id: KR2m0023_krp_162-bkkpn6}
   - {type: 'kr:newline', offset: 511, content: '
@@ -166,6 +168,7 @@ markers:
       ', id: KR2m0023_krp_162-bkkkrnewl33}
   - {type: line-break, offset: 533, content: '', id: KR2m0023_WYG_162-2b07}
   - {type: punctuation, offset: 551, content: (, id: KR2m0023_krp_162-bkkpn10}
+  - {type: voice, offset: 551, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 554, content: /, id: KR2m0023_krp_162-bkkpn11}
   - {type: punctuation, offset: 557, content: ), id: KR2m0023_krp_162-bkkpn12}
   - {type: 'kr:newline', offset: 557, content: '
@@ -219,6 +222,7 @@ markers:
       ', id: KR2m0023_krp_162-bkkkrnewl43}
   - {type: line-break, offset: 725, content: '', id: KR2m0023_WYG_162-3a08}
   - {type: punctuation, offset: 737, content: (, id: KR2m0023_krp_162-bkkpn16}
+  - {type: voice, offset: 737, length: 7, name: note, id: n4}
   - {type: punctuation, offset: 741, content: /, id: KR2m0023_krp_162-bkkpn17}
   - {type: punctuation, offset: 744, content: ), id: KR2m0023_krp_162-bkkpn18}
   - {type: 'kr:newline', offset: 749, content: '
@@ -266,4 +270,4 @@ markers:
 
       ', id: KR2m0023_krp_162-bkkkrnewl53}
   back: []
-hash: sha256:2a115e9af7e8e0c1a41aef3da59de7ac4cb22c01a780ce33dc3264f802568d42
+hash: sha256:0333ee4ec9de5805bb82a545ff8e2baaae59e3797ac3f2290ee3b8b9c301d0ba

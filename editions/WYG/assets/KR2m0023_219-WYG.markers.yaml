@@ -63,6 +63,7 @@ markers:
       ', id: KR2m0023_WYG_219-bkkkrnewl12}
   - {type: line-break, offset: 130, content: '', id: KR2m0023_WYG_219-1b04}
   - {type: punctuation, offset: 148, content: (, id: KR2m0023_WYG_219-bkkpn1}
+  - {type: voice, offset: 148, length: 11, name: note, id: n1}
   - {type: punctuation, offset: 151, content: /, id: KR2m0023_WYG_219-bkkpn2}
   - {type: punctuation, offset: 154, content: ), id: KR2m0023_WYG_219-bkkpn3}
   - {type: 'kr:newline', offset: 154, content: '
@@ -110,9 +111,11 @@ markers:
       ', id: KR2m0023_WYG_219-bkkkrnewl22}
   - {type: line-break, offset: 311, content: '', id: KR2m0023_WYG_219-2a05}
   - {type: punctuation, offset: 321, content: (, id: KR2m0023_WYG_219-bkkpn7}
+  - {type: voice, offset: 321, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 324, content: /, id: KR2m0023_WYG_219-bkkpn8}
   - {type: punctuation, offset: 327, content: ), id: KR2m0023_WYG_219-bkkpn9}
   - {type: punctuation, offset: 329, content: (, id: KR2m0023_WYG_219-bkkpn10}
+  - {type: voice, offset: 329, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 331, content: /, id: KR2m0023_WYG_219-bkkpn11}
   - {type: punctuation, offset: 333, content: ), id: KR2m0023_WYG_219-bkkpn12}
   - {type: 'kr:newline', offset: 337, content: '
@@ -230,6 +233,7 @@ markers:
       ', id: KR2m0023_WYG_219-bkkkrnewl50}
   - {type: line-break, offset: 798, content: '', id: KR2m0023_WYG_219-3b06}
   - {type: punctuation, offset: 803, content: (, id: KR2m0023_WYG_219-bkkpn13}
+  - {type: voice, offset: 803, length: 8, name: note, id: n4}
   - {type: punctuation, offset: 807, content: /, id: KR2m0023_WYG_219-bkkpn14}
   - {type: punctuation, offset: 811, content: ), id: KR2m0023_WYG_219-bkkpn15}
   - {type: 'kr:newline', offset: 823, content: '
@@ -331,4 +335,4 @@ markers:
 
       ', id: KR2m0023_WYG_219-bkkkrnewl71}
   back: []
-hash: sha256:43bd56c3df0179afa5aa632bc370714f7850a7b6f7e5cae0dbb6c5d273b068d6
+hash: sha256:93428a51a331dc0bcc3cbdbd89adc3b0e4748a94f64e1cfc087130e0ff31cc18
